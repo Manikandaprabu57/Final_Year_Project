@@ -1,0 +1,47 @@
+name: smart_ocr
+description: Offline Intelligent OCR and Text Correction App
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Camera & Image
+  image_picker: ^1.2.1
+
+  # Offline OCR
+  google_mlkit_text_recognition: ^0.15.1
+  tflite_flutter: ^0.12.1
+  image: ^4.2.0
+
+  # HTTP (future translation)
+  http: ^1.2.1
+
+  # Voice Output
+  flutter_tts: ^4.2.2
+
+  # PDF Generation & File Saving
+  pdf: ^3.10.8
+  path_provider: ^2.1.2
+  open_filex: ^4.4.0
+  image_cropper: ^11.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/dictionary/words.txt
+    - assets/models/ocr_model.tflite
